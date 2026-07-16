@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.sarbs.civil.app-mergeReleaseResources-31:/layout/splash_screen.xml",
+        "source": "com.sarbs.civil.app-main-33:/layout/splash_screen.xml"
+    },
+    {
+        "merged": "com.sarbs.civil.app-mergeReleaseResources-31:/layout/activity_main.xml",
+        "source": "com.sarbs.civil.app-main-33:/layout/activity_main.xml"
+    }
+]

@@ -1,0 +1,109 @@
+Create a complete production-ready native Android application for my existing website.
+
+Application details:
+- App name: CRMS
+- Package name: com.sarbs.civil
+- Language: Kotlin
+- Minimum Android version: Android 8.0, API 26
+- Target the latest installed Android SDK
+- Use AndroidX
+- Use Gradle Kotlin DSL if practical
+- Website URL: https://civil.sarbsbd.com/
+
+Main architecture:
+- Create a single-activity Android application.
+- Display the website using Android WebView.
+- The WebView must fill the screen below the system status bar.
+- Only allow normal in-app navigation for civil.sarbsbd.com.
+- Open telephone, email, map and external-domain links using appropriate Android applications.
+- Do not disable Android security protections unnecessarily.
+
+WebView requirements:
+- Enable JavaScript.
+- Enable DOM storage.
+- Enable database storage where supported.
+- Preserve login cookies and sessions.
+- Accept first-party cookies.
+- Support responsive mobile layout.
+- Support redirects.
+- Support window.open links safely.
+- Set an appropriate Android WebView user agent.
+- Do not ignore SSL certificate errors.
+- Do not permit cleartext HTTP traffic.
+- Keep all SARBS Civil pages inside the application.
+
+Location requirements:
+- Add ACCESS_FINE_LOCATION and ACCESS_COARSE_LOCATION permissions.
+- Request location permission at runtime.
+- Implement WebChromeClient.onGeolocationPermissionsShowPrompt.
+- Grant website location access only when the Android permission is granted.
+- Remember permission decisions appropriately.
+- Show a useful message when the user refuses location permission.
+- Make navigator.geolocation work inside the website.
+
+File and image upload requirements:
+- Implement WebChromeClient.onShowFileChooser.
+- Support HTML input type=file.
+- Support single and multiple file selection.
+- Support image, PDF, Word, Excel and general document uploads.
+- Support choosing an image from the Android photo picker or document picker.
+- Support taking a new photograph with the camera.
+- Use FileProvider correctly for camera output.
+- Add only the Android permissions actually required.
+- Work properly on recent Android versions without requesting broad storage permission.
+- Return selected files to the WebView correctly.
+- Cancel cleanly when no file is selected.
+
+Download requirements:
+- Detect downloadable files.
+- Use Android DownloadManager.
+- Preserve the authenticated website cookies when downloading protected files.
+- Show a Toast when a download starts.
+- Use a sensible filename.
+- Open completed files with an appropriate installed application when requested.
+
+User interface:
+- Add an Android splash screen with a placeholder SARBS Civil logo.
+- Add a thin page-loading progress indicator.
+- Add pull-to-refresh.
+- Add an attractive offline page with Retry button.
+- Add a loading state for slow connections.
+- Use SARBS blue as the primary theme color.
+- Handle screen rotation without unnecessarily losing the login session.
+- Hide the default ActionBar.
+- Respect status-bar and navigation-bar insets.
+
+Navigation:
+- Pressing Android Back should navigate back inside WebView history.
+- If there is no WebView history, ask the user to press Back again to exit.
+- Do not immediately close the application.
+- Preserve page state where possible.
+
+Security:
+- Only grant website permissions to https://civil.sarbsbd.com/.
+- Do not grant permissions to unknown domains.
+- Do not bypass SSL errors.
+- Disable unnecessary WebView file URL access.
+- Disable universal access from file URLs.
+- Avoid addJavascriptInterface unless absolutely necessary.
+- Validate external URLs before opening them.
+- Use HTTPS exclusively.
+
+Error handling:
+- Handle no-internet errors.
+- Handle DNS and timeout errors.
+- Do not replace the current page with the offline page for harmless subresource errors.
+- Provide a Retry button.
+- Log useful errors in debug builds only.
+
+Project completion:
+- Generate every required Kotlin, XML, manifest, Gradle and FileProvider path file.
+- Resolve all compilation errors.
+- Run Gradle tests where applicable.
+- Build a debug APK.
+- Tell me the exact APK output path.
+- Also explain how to create a signed release APK and AAB.
+
+Import required Android permissions
+
+Build the debug APK

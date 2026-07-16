@@ -1,0 +1,33 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color offline_text
+color sarbs_blue
+color sarbs_blue_dark
+color sarbs_blue_light
+color white
+drawable ic_offline
+drawable ic_refresh
+drawable logo
+drawable splash_background
+id btn_retry
+id offline_layout
+id progress_bar
+id splash_logo
+id splash_subtitle
+id splash_title
+id swipe_refresh
+id web_view
+layout activity_main
+layout splash_screen
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string download_completed
+string download_started
+string location_denied_message
+string offline_message
+string press_back_again
+string retry
+style Theme.CRMS
+xml file_paths

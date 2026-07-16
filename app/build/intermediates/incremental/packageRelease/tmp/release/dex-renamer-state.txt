@@ -1,0 +1,4 @@
+#Mon Jul 13 11:14:39 BDT 2026
+base.0=D\:\\Experimental\\civilRequApp\\app\\build\\intermediates\\dex\\release\\mergeDexRelease\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

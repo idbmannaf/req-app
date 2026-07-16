@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.sarbs.civil.app-merged_res-32:/drawable_logo.png.flat",
+        "source": "com.sarbs.civil.app-main-33:/drawable/logo.png"
+    },
+    {
+        "merged": "com.sarbs.civil.app-merged_res-32:/drawable_ic_refresh.xml.flat",
+        "source": "com.sarbs.civil.app-main-33:/drawable/ic_refresh.xml"
+    },
+    {
+        "merged": "com.sarbs.civil.app-merged_res-32:/layout_activity_main.xml.flat",
+        "source": "com.sarbs.civil.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.sarbs.civil.app-merged_res-32:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.sarbs.civil.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.sarbs.civil.app-merged_res-32:/drawable_splash_background.xml.flat",
+        "source": "com.sarbs.civil.app-main-33:/drawable/splash_background.xml"
+    },
+    {
+        "merged": "com.sarbs.civil.app-merged_res-32:/xml_file_paths.xml.flat",
+        "source": "com.sarbs.civil.app-main-33:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.sarbs.civil.app-merged_res-32:/drawable_ic_offline.xml.flat",
+        "source": "com.sarbs.civil.app-main-33:/drawable/ic_offline.xml"
+    },
+    {
+        "merged": "com.sarbs.civil.app-merged_res-32:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.sarbs.civil.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.sarbs.civil.app-merged_res-32:/layout_splash_screen.xml.flat",
+        "source": "com.sarbs.civil.app-main-33:/layout/splash_screen.xml"
+    }
+]

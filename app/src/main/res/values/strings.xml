@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CRMS</string>
+    <string name="offline_message">No Internet Connection\nPlease check your network and try again.</string>
+    <string name="retry">Retry</string>
+    <string name="press_back_again">Press back again to exit</string>
+    <string name="download_started">Download started…</string>
+    <string name="download_completed">Download completed</string>
+    <string name="location_denied_message">Location access is disabled. Some features may not work correctly.</string>
+</resources>
